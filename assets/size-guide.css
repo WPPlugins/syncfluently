@@ -1,0 +1,123 @@
+.fcpf-size-guide-entry {
+    margin:10px 0 4px;
+}
+.fct-attribute-selector+.fcpf-size-guide-entry {
+    margin-top:8px;
+}
+.fcpf-size-guide-button {
+    appearance:none;
+    border:1px solid #1F5B46;
+    background:#fff;
+    color:#1F5B46;
+    border-radius:8px;
+    padding:9px 15px;
+    font:inherit;
+    font-weight:650;
+    cursor:pointer;
+}
+.fcpf-size-guide-button:hover {
+    background:#F3FAC9;
+}
+.fcpf-size-guide-dialog {
+    width:min(900px,calc(100vw - 32px));
+    max-height:88vh;
+    border:0;
+    border-radius:14px;
+    padding:0;
+    color:#17211D;
+    background:#fff;
+    box-shadow:0 20px 60px rgba(0,0,0,.22);
+}
+.fcpf-size-guide-dialog::backdrop {
+    background:rgba(23,33,29,.55);
+}
+.fcpf-size-guide-shell {
+    padding:0;
+}
+.fcpf-size-guide-head {
+    position:sticky;
+    top:0;
+    z-index:2;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:18px 22px;
+    border-bottom:1px solid #DEDFD9;
+    background:#fff;
+}
+.fcpf-size-guide-head h2 {
+    margin:0;
+    font-size:1.35rem;
+}
+.fcpf-size-guide-close {
+    border:0;
+    background:transparent;
+    color:#17211D;
+    font-size:30px;
+    line-height:1;
+    cursor:pointer;
+    padding:0 4px;
+}
+.fcpf-size-guide-body {
+    padding:20px 22px 24px;
+    overflow:auto;
+}
+.fcpf-size-guide-section+ .fcpf-size-guide-section {
+    margin-top:28px;
+    padding-top:24px;
+    border-top:1px solid #DEDFD9;
+}
+.fcpf-size-guide-section h3 {
+    margin:0 0 10px;
+}
+.fcpf-size-guide-unit {
+    font-size:.85em;
+    font-weight:500;
+    color:#66706B;
+}
+.fcpf-size-guide-description,.fcpf-size-guide-image-description {
+    color:#66706B;
+}
+.fcpf-size-guide-image {
+    display:block;
+    max-width:100%;
+    height:auto;
+    margin:14px 0;
+    border-radius:10px;
+}
+.fcpf-size-guide-table-wrap {
+    overflow-x:auto;
+    margin-top:14px;
+}
+.fcpf-size-guide-table {
+    width:100%;
+    border-collapse:collapse;
+    min-width:520px;
+}
+.fcpf-size-guide-table th,.fcpf-size-guide-table td {
+    padding:10px 12px;
+    border:1px solid #DEDFD9;
+    text-align:center;
+    white-space:nowrap;
+}
+.fcpf-size-guide-table thead th,.fcpf-size-guide-table tbody th {
+    background:#F8F7F2;
+    font-weight:650;
+}
+.fcpf-size-guide-table th:first-child {
+    text-align:left;
+}
+.fcpf-size-guide-source {
+    margin:24px 0 0;
+    color:#66706B;
+    font-size:.9em;
+}
+@media(max-width:600px) {
+    .fcpf-size-guide-head,.fcpf-size-guide-body {
+        padding-left:16px;
+        padding-right:16px;
+    }
+    .fcpf-size-guide-dialog {
+        width:calc(100vw - 20px);
+    }
+}
